@@ -1,0 +1,6 @@
+{
+  "id": "ecde9d2e-16d8-4a08-8ab7-8e07878d48ba",
+  "functions": {
+    "main": "main.py:main"
+  }
+}
